@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Nirmalnath 👋
 
-<!--
-**Nirmalnath123/Nirmalnath123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (AI & ML) graduate from VIT, interested in machine learning, computer vision and NLP.
 
-Here are some ideas to get you started:
+## What I've worked on
+- **MediPlus: Silent Heart Attack Detector**: Logistic Regression and tuned SVM, 90.16% accuracy, with a patient-monitoring web app
+- **Recipe Recognition**: CNN food-image classifier (TensorFlow/Keras, IBM Watson), 89% accuracy
+- **Face Mask Detection**: real-time detection with OpenCV and MobileNetV2
+- **Chatbot**: intent-based bot built with IBM Watson Assistant, integrated with Slack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python · SQL · TensorFlow · Keras · OpenCV · Scikit-learn · Flask · Git
+
+## Contact
+[LinkedIn](https://linkedin.com/in/nirmalnath-k-c-937bbb235) · nirmalnathkc6@gmail.com
